@@ -7,6 +7,10 @@ Compatible with:
     [M8 Game Board](https://exileinparadise.com/sst-6809:m8_game_board) which adds video display, audio, and joystick port for games
     MC-10 M8 Back Porch which adds flash ROM usable like a “multi-cart” and a hardware serial port
 
+Installation
+
+The monitor flash binary file provided should be programmed to location $C000-$FFFF in the memory map of the SST39SF010 flash memory IC. Programming software will often give you an option to relocate binaries, that is how this is done in this case.
+
 Tutorial
 
 Connect the M8 board of your choice to the 40-pin connector J3.
